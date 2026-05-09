@@ -20,7 +20,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "8663707399:AAELxUmWSJPizsrco1ehoBn-SFT6jpg7Gos"
+BOT_TOKEN = "8663707399:AAEqzFA57Yiz8kRxA6WwE06Cz1nKv4mxpHE"
 YML_FILE_PATH = ".gitlab-ci.yml"
 BINARY_FILE_NAME = "soul"
 ATTACK_HISTORY_FILE = "attack_history.json"
